@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MapleSpire/.github/main/profile/images/cover.jpg" alt="One living C4 model for every architecture diagram: the same FoodDash container diagram in the 2D editor and as a 3D board" width="820">
+  <img src="https://raw.githubusercontent.com/MapleSpire/.github/main/profile/images/cover.jpg" alt="One living C4 model for every architecture diagram: the same FoodDash container diagram in the 2D editor and as a 3D city" width="820">
 </p>
 
 ---
@@ -36,6 +36,10 @@ export follows.
 
 Free and open source under the AGPL-3.0. Try it on your machine in a few minutes
 with Docker: [getting started](https://github.com/MapleSpire/maplespire/blob/main/docs/getting-started.md).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MapleSpire/.github/main/profile/images/3d-worlds.jpg" alt="One diagram, many worlds: the same C4 diagram in 3D as Neon City, 8-Bit Retro, Street Sketch and C4 Model" width="820">
+</p>
 
 ### Watch the 2½-minute tour
 
